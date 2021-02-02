@@ -7,8 +7,6 @@ To start, first clone the repository. From GitHub Desktop, select “File > Clon
 Once cloned, start by making a new branch to work on. It should be lowercase with no spaces, and be descriptive of the work you’ll be doing: `guide-edits`, `new-author-info`, `proofreading-pass`, etc. 
 
 > For the main `quire` repository, new branches can generally be made off of `master`. 
-> 
-> For `quire-starter`, `quire-starter-theme` or `quire-cli`, all branches should be made off of the current working `release-alpha` branch rather than `master`, which will be kept in synch with the current public release.
 
 With the new branch created you can work making improvements to the text or adding new material. Committing incrementally as you go. Commits should be centered around like items, such as changing the name of a single shortcode across multiple files, or implementing or re-working a single feature.
 
